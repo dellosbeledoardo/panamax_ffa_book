@@ -1,0 +1,128 @@
+Call 2026-12-04
+
+Committed before 18:00 CET. Fifth call. Flat book. M+1 is now Jan-27. No trade: the curve already prices the year-end fade and the January drop; my number is within $100 of it. Two conditional orders below.
+
+1. Market snapshot
+
+• P5TC spot: 4 Dec $22,355/day (+$409). Up every session since 20 Nov; the Panamax index hit its highest since 4 September on 3 Dec
+• December so far (4 of about 18 days): 21,311, 21,600, 21,946, 22,355. Average $21,803
+• FFA Dec-26: $20,443/day, BDRY holdings (derived), 2 Dec assessment (latest available; spot is up $755 since)
+• FFA Jan-27 (M+1): $17,793/day, same source, 2 Dec
+• FFA Feb-27 (M+2): $16,954/day, same source, 2 Dec
+• FFA Mar-27: $18,889/day, same source, 2 Dec
+• Curve shape: Jan 13% below Dec, Feb 5% below Jan, Mar 11% above Feb
+
+2. View
+
+• Contract: Jan-27 P5TC
+• My expected settlement: $17,700/day (range 16,600 to 18,900)
+• FFA price: $17,793/day (2 Dec assessment)
+• Edge: about -$90/day. Below $750 in either direction
+
+Chain:
+
+1. December. In 2021-2025 the rest of December never averaged above its first four days: median -10%, and -10% to -18% in the two years with a strong run-in (2021, 2023). This year has a strong run-in (early December about 15% above the November average). But near-term tonnage is tight, so I assume a slower fade: the last 14 days average about $20,300 (9% below today). December settles about $20,600
+2. January. January averaged 10% to 30% below December in every year 2021-2025 (median -17%, 2024 and 2025 only -11% and -10%). I use -14%: January about $17,700
+3. The curve's own January/December ratio is -13%, mine -14%. My December is $160 above the 2 Dec mark. Together they leave January within $100 of the curve
+
+3. Action
+
+• No trade at today's prices
+• Conditional, filled at today's Baltic forward assessment (18:30 CET):
+• SELL 10 days Jan-27 if the assessment is at or above $18,450 (forecast + 750)
+• BUY 10 days Jan-27 if the assessment is at or below $16,950 (forecast - 750)
+• Cost if filled: $125 x 10 = $1,250
+• Not traded: Dec-26 (current month, outside the M+1/M+2 rule) and Mar-27 (M+3)
+
+4. Thesis: why there is no gap
+
+What the curve is pricing
+
+A rally that peaks in early December, a December about $1,900 below today's spot, and a normal January drop.
+
+Why I agree with it this week
+
+• The case for a fade is real: the Panamax index rose 24% in November and spot is up another 6% in December, ballasters are building in Southeast Asia and Australasia (225 on 27 Nov), and those ships reach the Atlantic in January
+• The case against an early fade is also real: South Atlantic ballasters fell to 60, the Singapore round via Atlantic (P6) showed about 98 fewer ships than cargoes at 30 days, US soybean inspections are up about 60% year on year, and iron ore and Capesize are firm on Chinese restocking hopes
+• These two pull in opposite directions on January. Neither gives me $750
+
+What would change my mind
+
+• Sell January: spot stalls and turns this month while the January curve holds above $18,450, or China's November coal imports (due next week) show another clear fall
+• Buy January: Brazil's soybean exports start early in January, US grain inspections stay this strong into the new year, or China announces stimulus that lifts steel and coal buying (Central Economic Work Conference, mid-December)
+
+Watchlist: Feb/Mar spread (BUY Mar-27, SELL Feb-27)
+
+The thesis
+
+• February is usually a weak month for Panamax. Chinese New Year (6 Feb 2027) slows Chinese buying of coal and other cargoes for two to three weeks, and the South American grain season has not fully started yet
+• March is usually strong. Brazil's soybean harvest reaches the ports, export volumes peak, and the Atlantic needs many more ships. Chinese buying also restarts after the holiday
+• In 2021-2026 March averaged above February every year, with a median gap of +27%
+• The curve on 2 Dec prices March only $1,935 (+11%) above February. A fair gap, taking a cautious view, is about +18%, or about $3,050. That leaves an edge of about $1,100 per day, above my $750 rule
+• This year Brazil's soybean planting is on a normal schedule. Last year an early harvest pulled cargoes into February and made March weaker. A normal calendar points to a normal March peak
+
+Why I am holding back
+
+• Mar-27 is M+3 today. My rules only allow M+1 and M+2, and I do not change the rules on the day I want to trade
+• The rules would also need a clear method for a spread (how to size each leg and how to set a stop). I want that written first, not improvised
+
+Why I am not fully confident
+
+• The pattern is fading. In 2021-2024 the curve priced the gap too low; in 2025 and 2026 it priced it too high. The two most recent years go against me
+• The range is very wide: from +5% to +69%. One bad year can cancel the gains of several good ones
+• The wider Panamax outlook into 2027 is soft (more ships, weaker Pacific coal). A weak market can flatten the March peak
+• It is early. Most of what decides March (harvest pace, Chinese demand after the holiday) is not visible until January
+
+Next step
+
+• Review on 11 Dec. Mar-27 becomes M+2, and so tradeable under the current rules, on the first January call (8 Jan)
+• I act if the gap is still at or below about $2,300 (fair minus $750) and I see one confirming sign: Brazil's harvest starting on time, or the February price falling further below March
+
+In plain words
+
+Freight is hot right now, and everyone knows it will cool after Christmas. The forward prices already say so. I have no better number than the market this week, so I wait.
+
+5. Fundamentals checklist
+
+• Tonnage and ballasters: mixed. South Atlantic ballasters down to 60, SE Asia/Australasia up to 225; deficits on Indonesia-China (P5, day 10) and Atlantic routes, surplus on the transpacific (P3)
+• Cargoes: positive near term. US soybean inspections 17.46 Mt in 2026/27 through 19 Nov, up about 60%; transatlantic and fronthaul led the rally (P2A $27,714/day, highest-earning route)
+• Congestion, canals, weather: neutral. Nothing new found
+• Period market and sentiment: positive. Spot up every session since 20 Nov; BDI at a two-month high
+• Other sizes: positive. Capesize $44,561/day, Dalian iron ore's biggest weekly gain since March
+• Curve moved because: information. It follows spot with a steep discount into January
+
+Fixtures vs route index
+
+Not done this call: no fixture list for this week before the cut-off.
+
+6. Invalidation
+
+• Not applicable: no position
+• Stop if a conditional order fills: entry +/- $1,000, closed the next working day
+
+7. Review
+
+• Contracts settled since last call: Nov-26 (no position)
+• T1: closed 20 Nov at $18,429. Realised P&L +$7,890 after $2,500 costs
+• Last call's view: December $19,400. Spot has run well above it; December now looks about $20,600. On every call since 13 Nov my December number was below where December now looks
+• One lesson: I keep chasing spot with my December number. This week I start from history (how December usually ends) and check it against spot, not the other way round
+
+8. Black Sea
+
+• Not reviewed this week.
+
+9. Book summary
+
+Contract	Side	Days	Entry	Mark	Mark type	P&L
+(none open)						
+
+• Realised P&L to date: +$7,890 (T1)
+• Drawdown: none (flat book)
+• Limits used: 0/30 per month, 0/60 total
+
+Sources: Baltic Exchange via Reuters (Baird Maritime, Hellenic Shipping News, Finimize), BDRY holdings (Amplify ETFs), weekly dry market report (Hellenic Shipping News, 3 Dec), USDA via the same report. Seasonal ratios from my own 2021-2026 price history.
+
+Fill (added on the next trading day)
+
+• Jan-27 Baltic forward assessment on 4 Dec: $ /day
+• Triggered: yes / no
